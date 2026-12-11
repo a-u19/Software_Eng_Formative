@@ -1,6 +1,9 @@
 # Simple Read Me about Hello Page
 This page outlines how the hello page works with some user and technical documentation.
 
+GitHub Repo: https://github.com/a-u19/Software_Eng_Formative
+Link to Streamlit Cloud Deployment: https://softwareengformative-fzunrg5x7sd59cfhuikrpq.streamlit.app/
+
 ## User Documentation
 The usage of this website is very simple in the sense that it greets a user back once they enter their name and press the 'hi' button.
 If the 'hi' button is clicked without entering a name then it comes up with a warning, re-prompting the user to enter their name before pressing the button.
@@ -25,4 +28,4 @@ There weren't any challenges during the creation of this app, except from syntax
 The reason for using streamlit was purely because of the simplicity attached to it.
 
 For possible improvements, I would make a more complex app that has more to detail about, but the structure and contents of the documentation are more important in this instance.
-As such, I have focused on understanding what needs to be embedded within a README.md to make it sufficiently usable and meaningful for future Summatives.
+As such, I have focused on understanding what needs to be embedded within a README.md to make it sufficiently usable and meaningful for future summatives.
